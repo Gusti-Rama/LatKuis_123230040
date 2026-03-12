@@ -33,9 +33,6 @@ class _MovieDetailState extends State<MovieDetail> {
                   child: Image.network(
                     widget.movie.imgUrl,
                     fit: BoxFit.cover,
-                    // width:
-                    //     MediaQuery.of(context).size.width *
-                    //     0.8, // Responsive width
                   ),
                 ),
               ),
@@ -99,7 +96,7 @@ class _MovieDetailState extends State<MovieDetail> {
                     backgroundColor: Colors.blueAccent,
                     foregroundColor: Colors.white,
                     padding:
-                        const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
+                        const EdgeInsets.symmetric(horizontal: 130, vertical: 12),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(8.0),
                     ),
